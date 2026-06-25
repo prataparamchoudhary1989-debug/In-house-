@@ -1,0 +1,6 @@
+{
+  "name": "Inhouse Ad Campaign Builder",
+  "description": "Generate, customize, and preview high-performing multi-platform ad campaigns, copy, creative prompts, and video scripts for Inhouse legal HR review tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
